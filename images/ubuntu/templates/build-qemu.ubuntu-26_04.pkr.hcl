@@ -100,11 +100,18 @@ build {
     inline            = ["echo 'Reboot VM'", "sudo reboot"]
   }
 
+  # Ubuntu 26.04 sets up /tmp as a separate mount backend by RAM, and its defaults are too small for this build
+  # More info here: https://github.com/actions/runner-images/issues/14777
   provisioner "shell" {
     execute_command     = "sudo sh -c '{{ .Vars }} {{ .Path }}'"
     pause_before        = "5m0s"
-    script              = "${path.root}/../scripts/build/configure-limits.sh"
+    inline              = ["umount -l /tmp"]
     start_retry_timeout = "10m"
+  }
+
+  provisioner "shell" {
+    execute_command     = "sudo sh -c '{{ .Vars }} {{ .Path }}'"
+    script              = "${path.root}/../scripts/build/configure-limits.sh"
   }
 
   provisioner "file" {
