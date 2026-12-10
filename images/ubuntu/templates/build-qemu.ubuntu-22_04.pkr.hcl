@@ -42,9 +42,9 @@ source "qemu" "ubuntu-22_04" {
   cpu_model   = "max"
   disk_size   = "80G"
   # download from https://cloud-images.ubuntu.com/releases/jammy/release/
-  iso_url = "https://cloud-images.ubuntu.com/releases/jammy/release-20260320/ubuntu-22.04-server-cloudimg-amd64.img"
-  # taken from https://cloud-images.ubuntu.com/releases/jammy/release-20260320/MD5SUMS
-  iso_checksum     = "0d8646d16b91372aec21c09cb19097c1"
+  iso_url = "https://cloud-images.ubuntu.com/releases/jammy/release-20261109/ubuntu-22.04-server-cloudimg-amd64.img"
+  # taken from https://cloud-images.ubuntu.com/releases/jammy/release-20261109/MD5SUMS
+  iso_checksum     = "56dea8d5d4d13bc8912f4593c67f1c1f"
   cd_files         = ["./kvm-cloud-init-22_04/*"]
   cd_label         = "cidata"
   ssh_username     = "ubuntu"

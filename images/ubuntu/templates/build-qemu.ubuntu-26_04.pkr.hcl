@@ -46,9 +46,9 @@ source "qemu" "ubuntu-26_04" {
   cpu_model   = "max"
   disk_size   = "80G"
   # download from https://cloud-images.ubuntu.com/releases/resolute/release/
-  iso_url = "https://cloud-images.ubuntu.com/releases/resolute/release-20261108/ubuntu-26.04-server-cloudimg-amd64.img"
-  # taken from https://cloud-images.ubuntu.com/releases/resolute/release-20261108/MD5SUMS
-  iso_checksum     = "43fb3d2b80d88f1c5fac22e3711156a3"
+  iso_url = "https://cloud-images.ubuntu.com/releases/resolute/release-20261129/ubuntu-26.04-server-cloudimg-amd64.img"
+  # taken from https://cloud-images.ubuntu.com/releases/resolute/release-20261129/MD5SUMS
+  iso_checksum     = "d71247fc4cbe4bd52c6cd0913f075053"
   cd_files         = ["./kvm-cloud-init-26_04/*"]
   cd_label         = "cidata"
   ssh_username     = "ubuntu"

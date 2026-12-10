@@ -1,2 +1,2 @@
-instance-id: ubuntu-cloud-test
-local-hostname: ubuntu-cloud-test
+instance-id: github-runner-ubuntu-24_04-mmio
+local-hostname: github-runner-ubuntu-24_04-mmio
